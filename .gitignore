@@ -1,0 +1,5 @@
+# comentarios de html-comments: son locales, no se publican
+*.comments.md
+*.comments.json
+*.comments-*.md
+*.comments-*.json
