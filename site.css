@@ -203,3 +203,6 @@ a.evcard:hover { border-color: var(--sky); }
 .dl a.card:hover { border-color: var(--sky); }
 .dl img { width: 100%; height: 200px; object-fit: cover; object-position: top; border-radius: 6px; }
 .dl .pdf { height: 200px; display: flex; align-items: center; justify-content: center; border-radius: 6px; background: linear-gradient(135deg, var(--blue-1), var(--blue-2)); color: var(--sky); font-size: 28px; font-weight: 800; letter-spacing: .1em; }
+.figs { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); align-items: start; margin-top: 14px; }
+.figs figure.poster img { max-height: 340px; object-fit: contain; }
+figure.poster.wide { margin-top: 14px; }
